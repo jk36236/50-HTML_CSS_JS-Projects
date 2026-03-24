@@ -1,0 +1,16 @@
+install extensions:-
+prettier
+auto rename
+bracket pair colorizer
+
+settings
+format on save, check it
+
+go to cdnjs-> search font awesome and copy link and paste in boilerplate
+
+
+we want some default css:
+search google font - Muli / full axis - select the style
+usin import copy code and paste in css 
+
+add some default css as in code
